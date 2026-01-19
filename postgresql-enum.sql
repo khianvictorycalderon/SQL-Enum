@@ -15,3 +15,6 @@ INSERT INTO users (name, status) VALUES
     ('Aries', 'active'),
     ('Alex', 'banned'),
     ('Caleb', 'active');
+
+-- Selecting everything
+SELECT * FROM users;
