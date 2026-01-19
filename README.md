@@ -6,8 +6,8 @@ Type safety enforcer for MySQL and PostgreSQL
 - PostgreSQL Server (Local)
 
 ## Previews
-![MySQL Preview]("preview_mysql.png");
-![PostgreSQL Preview]("preview_postgresql.png");
+![MySQL Preview](preview_mysql.png);
+![PostgreSQL Preview](preview_postgresql.png);
 
 ## Setup:
 1. Clone this repository `git clone https://github.com/khianvictorycalderon/SQL-Enum.git`
