@@ -7,3 +7,11 @@ CREATE TABLE users (
     name TEXT NOT NULL,
     status user_status NOT NULL
 );
+
+-- Insert mock data
+INSERT INTO users (name, status) VALUES
+    ('Annie', 'active'),
+    ('Dave', 'inactive'),
+    ('Aries', 'active'),
+    ('Alex', 'banned'),
+    ('Caleb', 'active');
