@@ -1,5 +1,5 @@
 -- Create type
-CREATE TYPE user_status ENUM('active', 'inactive', 'banned');
+CREATE TYPE user_status AS ENUM('active', 'inactive', 'banned');
 
 -- Create table
 CREATE TABLE users (
