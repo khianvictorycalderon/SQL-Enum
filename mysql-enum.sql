@@ -11,4 +11,4 @@ INSERT INTO users (name, status) VALUES
     ('Jake', 'inactive'),
     ('Blake', 'active'),
     ('Jane', 'active'),
-    ('Bob', 'banned'),
+    ('Bob', 'banned');
